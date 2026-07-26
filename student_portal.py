@@ -12,7 +12,7 @@ print("Kindly provide the following details.")
 
 full_name = input("\n Enter your full name[SURNAME FIRST eg. Mensah Emmanuel]: ")
 std_id = input("\n Enter student ID: ")
-programme = input("\n Enter programme of study[eg. BSc Biological Science,BEd Information Tecnology...] : ")
+programme = input("\n Enter programme of study[eg. BSc Biological Science,BEd Information Technology...] : ")
 level = input("\n Level of study: ")
 age = input("\n Enter your age: ")
 university_email = input("\n Enter student email[eg. kwmensah@st.ug.edu.gh] : ")
